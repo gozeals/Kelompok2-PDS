@@ -1,0 +1,150 @@
+﻿dataset,file,column,type,rows_file,rows_profiled,profile_scope,n_missing,pct_missing,n_unique,used_in_dashboard,description
+tourism,attraction.csv,ATT_ID,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,632,yes,Attraction identifier (kept as text: long numeric IDs lose precision as numbers)
+tourism,attraction.csv,ATT_NAME_TH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,628,yes,Attraction name in Thai
+tourism,attraction.csv,ATT_NAME_EN,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),12,1.9,541,yes,"Attraction name in English; sometimes missing, Thai text or the placeholder 'ไม่มี' (none)"
+tourism,attraction.csv,ATT_DETAIL_TH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),169,26.7,343,no,""
+tourism,attraction.csv,ATT_DETAIL_EN,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),611,96.7,21,no,English description (not used)
+tourism,attraction.csv,ATT_NEARBY_LOCATION,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),18,2.8,610,no,""
+tourism,attraction.csv,ATT_CATEGORY,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,3,yes,Category code (1-3); translated to English in R/data_cleaning.R
+tourism,attraction.csv,ATT_TYPE,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,31,yes,Attraction type code; translated to English in R/data_cleaning.R
+tourism,attraction.csv,ATT_ADDRESS,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),190,30.1,339,yes,Address text
+tourism,attraction.csv,ATT_ADDRESS_ALLEY,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),442,69.9,172,no,""
+tourism,attraction.csv,ATT_ADDRESS_ROAD,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),55,8.7,222,yes,Road name
+tourism,attraction.csv,ATT_PROVINCE_ID,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,1,yes,Province code; 1001 = Bangkok (กรุงเทพมหานคร) - used to filter Bangkok
+tourism,attraction.csv,ATT_DISTRICT_ID,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,49,no,""
+tourism,attraction.csv,ATT_SUBDISTRICT_ID,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),568,89.9,34,no,""
+tourism,attraction.csv,ATT_REGION_ID,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,1,no,""
+tourism,attraction.csv,ATT_POSTCODE,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),22,3.5,30,no,""
+tourism,attraction.csv,ATT_TEL,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),43,6.8,565,yes,Contact phone
+tourism,attraction.csv,ATT_EMAIL,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),489,77.4,137,no,""
+tourism,attraction.csv,ATT_START_END,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),91,14.4,398,yes,"Opening hours (free text, Thai)"
+tourism,attraction.csv,ATT_FEE_TH,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),539,85.3,25,no,""
+tourism,attraction.csv,ATT_FEE_TH_KID,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),554,87.7,24,no,""
+tourism,attraction.csv,ATT_FEE_EN,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),543,85.9,22,no,""
+tourism,attraction.csv,ATT_FEE_EN_KID,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),568,89.9,16,no,""
+tourism,attraction.csv,ATT_ACTIVITY,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,ATT_HILIGHT,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),622,98.4,11,no,""
+tourism,attraction.csv,ATT_REWARD,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),619,97.9,10,no,""
+tourism,attraction.csv,ATT_SUITABLE_DURATION,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),622,98.4,3,no,""
+tourism,attraction.csv,ATT_MARKET_LIMITATION,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),621,98.3,12,no,""
+tourism,attraction.csv,ATT_MARKET_CHANCE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),621,98.3,12,no,""
+tourism,attraction.csv,ATT_RULE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),622,98.4,3,no,""
+tourism,attraction.csv,ATT_ACCESSIBILITY,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),630,99.7,3,no,""
+tourism,attraction.csv,ATT_LOCATION,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,629,yes,"Coordinates as one text field 'lat, lon' (WGS 84); parsed into lat/lon"
+tourism,attraction.csv,ATT_FACILITIES_CONTACT,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),631,99.8,2,no,""
+tourism,attraction.csv,ATT_TRAVELER_PRE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),626,99.1,6,no,""
+tourism,attraction.csv,ATT_WEBSITE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),316,50,300,yes,Website URL
+tourism,attraction.csv,ATT_FACEBOOK,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),609,96.4,20,no,""
+tourism,attraction.csv,ATT_INSTAGRAM,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),625,98.9,7,no,""
+tourism,attraction.csv,ATT_TIKTOK,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,ATT_YOUTUBE,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,ATT_CREDIT,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),616,97.5,2,no,""
+tourism,attraction.csv,ATT_CASH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),610,96.5,2,no,""
+tourism,attraction.csv,ATT_PAYMENT,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),614,97.2,2,no,""
+tourism,attraction.csv,ATT_REMARK,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,ATT_BOOKING_DETAIL,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,ATT_CREATED_BY,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,7,no,""
+tourism,attraction.csv,ATT_CREATED_DATE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,45,no,Creation date (M/D/YYYY)
+tourism,attraction.csv,ATT_UPDATED_BY,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,12,no,""
+tourism,attraction.csv,ATT_UPDATED_DATE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,62,yes,Last update date (M/D/YYYY); used to keep the newest record among duplicates
+tourism,attraction.csv,ATT_LINE,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),626,99.1,6,no,""
+tourism,attraction.csv,STATUS_DATA,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,1,no,""
+tourism,attraction.csv,ATT_STATUS,integer (stored as text),8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,2,no,Record status code; meaning not documented in the source. Both Bangkok records with value 4 are test records
+tourism,attraction.csv,ATT_STATUS_REMARK,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),630,99.7,2,no,""
+tourism,attraction.csv,ATT_ACCESSIBILITY_OTHER,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),631,99.8,2,no,""
+tourism,attraction.csv,STAR_LEVEL,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),625,98.9,3,no,""
+tourism,attraction.csv,STAR_TYPE,numeric,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),625,98.9,4,no,""
+tourism,attraction.csv,STAR_DATE_START,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),625,98.9,7,no,""
+tourism,attraction.csv,STAR_DATE_END,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),625,98.9,7,no,""
+tourism,attraction.csv,SHA_LEVEL,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,SHA_TYPE,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,SHA_CODE,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,CF_HOTEL,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,REGION_NAME_TH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,1,no,""
+tourism,attraction.csv,PROVINCE_NAME_TH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,1,no,Province name in Thai
+tourism,attraction.csv,DISTRICT_NAME_TH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,49,yes,District (khet) name in Thai
+tourism,attraction.csv,SUBDISTRICT_NAME_TH,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),569,90,33,no,""
+tourism,attraction.csv,ATT_CATEGORY_LABEL,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,3,yes,Category label in Thai
+tourism,attraction.csv,ATT_TYPE_LABEL,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),0,0,31,yes,Type label in Thai
+tourism,attraction.csv,STAR_TYPE_LABEL,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),625,98.9,4,no,""
+tourism,attraction.csv,SHA_LEVEL_LABEL,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,SHA_TYPE_LABEL,empty,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),632,100,1,no,""
+tourism,attraction.csv,TTA_DATA,text,8848,632,Bangkok rows (ATT_PROVINCE_ID = 1001),620,98.1,6,no,""
+tourism,bangkok_tourism_statistics_2022_2025.csv,year,integer (stored as text),4,4,all rows,0,0,4,yes,"Reference year (2022, 2023, 2024, 2025); one row per year"
+tourism,bangkok_tourism_statistics_2022_2025.csv,city,text,4,4,all rows,0,0,1,no,City (Bangkok); shown on the Data Panel only
+tourism,bangkok_tourism_statistics_2022_2025.csv,province_or_area,text,4,4,all rows,0,0,1,no,Province or area (Bangkok); shown on the Data Panel only
+tourism,bangkok_tourism_statistics_2022_2025.csv,accommodation_guests_persons,integer (stored as text),4,4,all rows,0,0,4,yes,Number of accommodation guests (persons)
+tourism,bangkok_tourism_statistics_2022_2025.csv,occupancy_rate_percent,numeric,4,4,all rows,0,0,4,yes,Accommodation occupancy rate (%)
+tourism,bangkok_tourism_statistics_2022_2025.csv,total_visitors_persons,integer (stored as text),4,4,all rows,0,0,4,yes,Total number of visitors (persons)
+tourism,bangkok_tourism_statistics_2022_2025.csv,visitor_receipts_million_baht,numeric,4,4,all rows,0,0,4,yes,Receipts from visitors (million THB)
+tourism,bangkok_tourism_statistics_2022_2025.csv,data_status,text,4,4,all rows,0,0,4,yes,"NSO status of the row: as_published (2022), revised_in_Statistical_Yearbook_2025 (2023), latest_published_in_Statistical_Yearbook_2026 (2024), preliminary_2025p (2025)"
+tourism,bangkok_tourism_statistics_2022_2025.csv,source_title,text,4,4,all rows,0,0,3,yes,"Statistical Yearbook Thailand edition, table (17.2) and printed pages"
+tourism,bangkok_tourism_statistics_2022_2025.csv,source_url,text,4,4,all rows,0,0,3,yes,Source document URL (NSO e-book PDF)
+transport (GTFS),agency.txt,agency_id,text,126,126,all rows,0,0,124,yes,Operator ID; NOT unique in this feed (CCT and SBT appear twice)
+transport (GTFS),agency.txt,agency_name,text,126,126,all rows,0,0,126,yes,Operator name 'Thai;English'
+transport (GTFS),agency.txt,agency_url,text,126,126,all rows,0,0,99,yes,Operator website
+transport (GTFS),agency.txt,agency_timezone,text,126,126,all rows,0,0,1,no,Time zone (all Asia/Bangkok)
+transport (GTFS),routes.txt,route_id,integer (stored as text),2066,2066,all rows,0,0,2066,yes,Route ID (unique)
+transport (GTFS),routes.txt,agency_id,text,2066,2066,all rows,0,0,124,yes,Operator ID -> agency.txt
+transport (GTFS),routes.txt,route_short_name,text,2066,2066,all rows,0,0,1202,yes,Short route name / number
+transport (GTFS),routes.txt,route_long_name,text,2066,2066,all rows,0,0,1735,yes,Long route name 'Thai;English'
+transport (GTFS),routes.txt,route_desc,text,2066,2066,all rows,0,0,69,no,Route description 'Thai;English' (not used)
+transport (GTFS),routes.txt,route_type,integer (stored as text),2066,2066,all rows,0,0,5,yes,"GTFS mode code: 0 tram/light rail, 1 subway/metro, 2 rail, 3 bus, 4 ferry"
+transport (GTFS),routes.txt,route_color,text,2066,2066,all rows,0,0,81,yes,Route colour (hex without #); used for map lines
+transport (GTFS),stops.txt,stop_id,integer (stored as text),17081,17081,all rows,0,0,17081,yes,Stop ID (unique)
+transport (GTFS),stops.txt,stop_name,text,17081,17081,all rows,0,0,8988,yes,Stop name 'Thai;English'; 'จุดขึ้นลง;visual stop' marks unnamed boarding points
+transport (GTFS),stops.txt,stop_lat,numeric,17081,17081,all rows,0,0,17040,yes,Latitude (WGS 84)
+transport (GTFS),stops.txt,stop_lon,numeric,17081,17081,all rows,0,0,17041,yes,Longitude (WGS 84)
+transport (GTFS),stops.txt,zone_id,integer (stored as text),17081,17081,all rows,0,0,17081,no,Fare zone (not used)
+transport (GTFS),stops.txt,wheelchair_boarding,integer (stored as text),17081,17081,all rows,0,0,2,no,Wheelchair boarding flag (not used)
+transport (GTFS),trips.txt,route_id,integer (stored as text),4644,4644,all rows,0,0,2062,yes,Route -> routes.txt
+transport (GTFS),trips.txt,service_id,integer (stored as text),4644,4644,all rows,0,0,7,yes,Service calendar -> calendar.txt
+transport (GTFS),trips.txt,trip_id,integer (stored as text),4644,4644,all rows,0,0,4644,yes,Trip ID (unique)
+transport (GTFS),trips.txt,trip_headsign,text,4644,4644,all rows,0,0,1317,no,Headsign 'Thai;English' (not used)
+transport (GTFS),trips.txt,direction_id,integer (stored as text),4644,4644,all rows,0,0,2,no,Direction 0/1 (not used)
+transport (GTFS),trips.txt,shape_id,integer (stored as text),4644,4644,all rows,0,0,3527,yes,Geometry -> shapes.txt; most-used shape per route is drawn
+transport (GTFS),trips.txt,wheelchair_accessible,integer (stored as text),4644,4644,all rows,0,0,2,no,Wheelchair flag (not used)
+transport (GTFS),stop_times.txt,trip_id,integer (stored as text),158319,158319,all rows,0,0,4644,yes,Trip -> trips.txt
+transport (GTFS),stop_times.txt,arrival_time,time HH:MM:SS,158319,158319,all rows,0,0,8666,no,Arrival time; relative to 00:00:00 for frequency-based trips
+transport (GTFS),stop_times.txt,departure_time,time HH:MM:SS,158319,158319,all rows,0,0,8688,yes,Departure time; absolute only for trips not in frequencies.txt
+transport (GTFS),stop_times.txt,stop_id,integer (stored as text),158319,158319,all rows,0,0,16862,yes,Stop -> stops.txt
+transport (GTFS),stop_times.txt,stop_sequence,integer (stored as text),158319,158319,all rows,0,0,144,yes,Order of stop within trip
+transport (GTFS),stop_times.txt,timepoint,integer (stored as text),158319,158319,all rows,0,0,1,no,Timepoint flag (not used)
+transport (GTFS),shapes.txt,shape_id,integer (stored as text),3862575,3862575,all rows,0,0,3534,yes,Shape ID
+transport (GTFS),shapes.txt,shape_pt_lat,numeric,3862575,3862575,all rows,0,0,329481,yes,Shape point latitude
+transport (GTFS),shapes.txt,shape_pt_lon,numeric,3862575,3862575,all rows,0,0,287404,yes,Shape point longitude
+transport (GTFS),shapes.txt,shape_pt_sequence,integer (stored as text),3862575,3862575,all rows,0,0,7805,yes,Point order within shape
+transport (GTFS),frequencies.txt,trip_id,integer (stored as text),10051,10051,all rows,0,0,4417,yes,Trip -> trips.txt
+transport (GTFS),frequencies.txt,start_time,time HH:MM:SS,10051,10051,all rows,0,0,550,yes,Window start
+transport (GTFS),frequencies.txt,end_time,time HH:MM:SS,10051,10051,all rows,0,0,554,yes,Window end
+transport (GTFS),frequencies.txt,headway_secs,integer (stored as text),10051,10051,all rows,0,0,131,yes,"Headway in seconds (some rows are 0 = invalid, ignored)"
+transport (GTFS),calendar.txt,service_id,integer (stored as text),7,7,all rows,0,0,7,yes,Service ID
+transport (GTFS),calendar.txt,monday,integer (stored as text),7,7,all rows,0,0,2,yes,Runs on Monday (1/0); likewise tuesday..sunday
+transport (GTFS),calendar.txt,tuesday,integer (stored as text),7,7,all rows,0,0,2,yes,""
+transport (GTFS),calendar.txt,wednesday,integer (stored as text),7,7,all rows,0,0,2,yes,""
+transport (GTFS),calendar.txt,thursday,integer (stored as text),7,7,all rows,0,0,2,yes,""
+transport (GTFS),calendar.txt,friday,integer (stored as text),7,7,all rows,0,0,2,yes,""
+transport (GTFS),calendar.txt,saturday,integer (stored as text),7,7,all rows,0,0,2,yes,""
+transport (GTFS),calendar.txt,sunday,integer (stored as text),7,7,all rows,0,0,2,yes,""
+transport (GTFS),calendar.txt,start_date,integer (stored as text),7,7,all rows,0,0,1,yes,Service start (YYYYMMDD)
+transport (GTFS),calendar.txt,end_date,integer (stored as text),7,7,all rows,0,0,1,yes,Service end (YYYYMMDD)
+transport (GTFS),calendar_dates.txt,service_id,integer (stored as text),105,105,all rows,0,0,5,no,Service ID (file read but not used in any calculation)
+transport (GTFS),calendar_dates.txt,date,integer (stored as text),105,105,all rows,0,0,21,no,Exception date (YYYYMMDD)
+transport (GTFS),calendar_dates.txt,exception_type,integer (stored as text),105,105,all rows,0,0,2,no,"1 = added, 2 = removed (not used)"
+transport (GTFS),feed_info.txt,feed_publisher_name,text,1,1,all rows,0,0,1,yes,"Publisher (Office of Transport and Traffic Policy and Planning, Ministry of Transport)"
+transport (GTFS),feed_info.txt,feed_publisher_url,text,1,1,all rows,0,0,1,yes,""
+transport (GTFS),feed_info.txt,feed_lang,text,1,1,all rows,0,0,1,no,""
+transport (GTFS),feed_info.txt,feed_start_date,integer (stored as text),1,1,all rows,0,0,1,yes,Feed validity start
+transport (GTFS),feed_info.txt,feed_end_date,integer (stored as text),1,1,all rows,0,0,1,yes,Feed validity end
+transport (GTFS),feed_info.txt,feed_version,integer (stored as text),1,1,all rows,0,0,1,yes,Feed version
+transport (GTFS),feed_info.txt,feed_contact_url,text,1,1,all rows,0,0,1,no,""
+transport (GTFS),fare_attributes.txt,fare_id,integer (stored as text),924482,924482,all rows,0,0,924482,no,Fare ID (file not used: no fare analysis requested)
+transport (GTFS),fare_attributes.txt,price,numeric,924482,924482,all rows,0,0,458,no,""
+transport (GTFS),fare_attributes.txt,currency_type,text,924482,924482,all rows,0,0,1,no,""
+transport (GTFS),fare_attributes.txt,payment_method,integer (stored as text),924482,924482,all rows,0,0,1,no,""
+transport (GTFS),fare_attributes.txt,transfers,integer (stored as text),924482,924482,all rows,0,0,1,no,""
+transport (GTFS),fare_attributes.txt,agency_id,text,924482,924482,all rows,0,0,107,no,""
+transport (GTFS),fare_rules.txt,fare_id,integer (stored as text),924482,924482,all rows,0,0,924482,no,Fare ID (file not used)
+transport (GTFS),fare_rules.txt,route_id,text,924482,924482,all rows,0,0,1786,no,""
+transport (GTFS),fare_rules.txt,origin_id,text,924482,924482,all rows,0,0,6666,no,""
+transport (GTFS),fare_rules.txt,destination_id,text,924482,924482,all rows,0,0,6665,no,""
